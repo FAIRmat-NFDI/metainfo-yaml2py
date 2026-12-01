@@ -42,8 +42,8 @@ dev = [
 metainfo-yaml2py = "metainfoyaml2py.metainfoyaml2py:main"
 
 [project.urls]
-"Homepage" = "https://github.com/hampusnasstrom/metainfo-yaml2py"
-"Bug Tracker" = "https://github.com/hampusnasstrom/metainfo-yaml2py/issues"
+"Homepage" = "https://github.com/FAIRmat-NFDI/metainfo-yaml2py"
+"Bug Tracker" = "https://github.com/FAIRmat-NFDI/metainfo-yaml2py/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
