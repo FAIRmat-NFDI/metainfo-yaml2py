@@ -24,6 +24,12 @@ pip install -e .
 ```
 
 ## Example
+Names with spaces become snake_case in Python. For example, the quantity
+`Peak Height` becomes `peak_height`. Existing names such as `Activity` keep
+their spelling. Avoid defining both `Peak Height` and `peak_height` in the
+same section because they would produce the same attribute. The converted
+name must be a valid Python identifier, so use `Sample 3D` instead of `3D Sample`.
+
 Running `metainfo-yaml2py` on the following YAML file (with the `-n` flag):
 ```yaml
 definitions:
